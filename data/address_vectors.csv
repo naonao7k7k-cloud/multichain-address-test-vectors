@@ -1,0 +1,9 @@
+network,address_family,sample_address,expected_valid,requires_memo,notes
+BTC,Bech32,bc1qw508d6qejxtdg4y5r3zarvary0c5xw7kv8f3t4,true,false,Valid SegWit v0 mainnet address
+BTC,Invalid,0x742d35Cc6634C0532925a3b844Bc454e4438f44e,false,false,Wrong-network EVM address pasted in BTC field
+ETH,EVM,0x742d35Cc6634C0532925a3b844Bc454e4438f44e,true,false,Valid EIP-55 EVM address
+TRX,Base58Check,TNPeeaaFB7K9cmo4uQpcU32zGK8G1NYqeL,true,false,Valid TRON TRC-20 address
+XRP,Base58Check,rEb8TK3gBgk5auZkwc6sHnwrGVJH8DuaLh,true,true,Classic XRP address; exchange deposits require uint32 Destination Tag
+XLM,StrKey,GBBD47IF6LWK7P7MDEVSCWR7DPUWV3NY3DTQEVFL4NAT4AQH3ZLLFLA5,true,true,Stellar Ed25519 public key; exchange deposits require Memo
+TON,UserFriendly,EQCD39VS5jcptHL8vMjEXrzGaRcCVYto7HUn4bpAOg8xqB2N,true,true,TON bounceable address; exchange deposits require Memo/Comment
+SOL,Base58,7EYnhQoR9YM3N7UoaKRoA44Uy8JeaZV3qyouov87awMs,true,false,Valid Solana Ed25519 public key
