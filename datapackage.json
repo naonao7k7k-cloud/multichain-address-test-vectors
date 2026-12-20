@@ -1,0 +1,49 @@
+{
+  "profile": "tabular-data-package",
+  "name": "multichain-address-test-vectors",
+  "title": "Multi-Chain Cryptocurrency Address & Memo Validation Test Vectors",
+  "description": "Reproducible CC-BY-4.0 test vectors covering valid/invalid address formats and destination-tag/memo rules across major blockchains.",
+  "homepage": "https://veerswap.com/",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/",
+      "title": "Creative Commons Attribution 4.0"
+    }
+  ],
+  "resources": [
+    {
+      "name": "address-vectors",
+      "path": "data/address_vectors.csv",
+      "profile": "tabular-data-resource",
+      "schema": {
+        "fields": [
+          {
+            "name": "network",
+            "type": "string"
+          },
+          {
+            "name": "address_family",
+            "type": "string"
+          },
+          {
+            "name": "sample_address",
+            "type": "string"
+          },
+          {
+            "name": "expected_valid",
+            "type": "boolean"
+          },
+          {
+            "name": "requires_memo",
+            "type": "boolean"
+          },
+          {
+            "name": "notes",
+            "type": "string"
+          }
+        ]
+      }
+    }
+  ]
+}
